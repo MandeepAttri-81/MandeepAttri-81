@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="248" viewBox="0 0 540 248" fill="none" role="img" aria-label="LeetCode Java Vault Project Card">
+  <title>LeetCode Java Vault — 67+ Synced Solutions &amp; Problem Notes</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="540" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13141f"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0af68"/>
+      <stop offset="55%" stop-color="#f7768e"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#e0af68" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e0af68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="540" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0af68" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3b4261" stop-opacity="0.8"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="538" height="246" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="1" y="1" width="538" height="246" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="538" height="246" fill="url(#glow)"/>
+    <rect x="1" y="1" width="538" height="4" fill="url(#topBar)"/>
+
+    <!-- Decorative code brackets -->
+    <text x="458" y="88" class="mono" font-size="68" font-weight="700" fill="#e0af68" fill-opacity="0.09">{ }</text>
+
+    <!-- Icon badge -->
+    <rect x="24" y="24" width="46" height="46" rx="12" fill="#1f2335" stroke="#e0af68" stroke-opacity="0.5" stroke-width="1.2"/>
+    <!-- Lightning bolt icon -->
+    <path d="M49 33L38 49H46L44 61L56 44H48L49 33Z" stroke="#e0af68" stroke-width="1.9" fill="#e0af68" fill-opacity="0.2" stroke-linejoin="round"/>
+
+    <!-- Star badge pill -->
+    <rect x="386" y="28" width="128" height="24" rx="12" fill="#1f2335" stroke="#e0af68" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="450" y="44" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#e0af68">★ 1  •  DAILY SYNC</text>
+
+    <!-- Title -->
+    <text x="84" y="44" class="sans" font-size="21" font-weight="800" fill="#c0caf5">LeetCode Java Vault</text>
+    <text x="84" y="63" class="mono" font-size="11.5" fill="#787c99">Java • Auto-Synced DSA Repository</text>
+
+    <!-- Description -->
+    <text x="26" y="100" class="sans" font-size="13.5" fill="#a9b1d6">Clean Java solutions &amp; problem writeups organized by topic —</text>
+    <text x="26" y="120" class="sans" font-size="13.5" fill="#a9b1d6">backed by 367+ solved problems on LeetCode.</text>
+
+    <!-- Highlight bullets -->
+    <g transform="translate(26, 138)">
+      <rect x="0" y="0" width="234" height="26" rx="7" fill="#1f2335" fill-opacity="0.85"/>
+      <text x="10" y="17" class="mono" font-size="11" fill="#e0af68">▸</text>
+      <text x="22" y="17" class="mono" font-size="11" fill="#c0caf5">67 Java Solutions + 68 Notes</text>
+
+      <rect x="244" y="0" width="244" height="26" rx="7" fill="#1f2335" fill-opacity="0.85"/>
+      <text x="254" y="17" class="mono" font-size="11" fill="#9ece6a">▸</text>
+      <text x="266" y="17" class="mono" font-size="11" fill="#c0caf5">367+ Solved on LeetCode</text>
+    </g>
+
+    <!-- Tech pills -->
+    <g transform="translate(26, 178)">
+      <rect x="0" y="0" width="54" height="22" rx="6" fill="#24283b" stroke="#e0af68" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="27" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#e0af68">Java</text>
+
+      <rect x="62" y="0" width="56" height="22" rx="6" fill="#24283b" stroke="#7aa2f7" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="90" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#7aa2f7">DSA</text>
+
+      <rect x="126" y="0" width="118" height="22" rx="6" fill="#24283b" stroke="#bb9af7" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="185" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#bb9af7">Monotonic Stack</text>
+
+      <rect x="252" y="0" width="116" height="22" rx="6" fill="#24283b" stroke="#f7768e" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="310" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#f7768e">Sliding Window</text>
+
+      <rect x="376" y="0" width="52" height="22" rx="6" fill="#24283b" stroke="#9ece6a" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="402" y="15" text-anchor="middle" class="mono" font-size="10.5" fill="#9ece6a">DP</text>
+    </g>
+
+    <!-- Footer -->
+    <line x1="26" y1="212" x2="514" y2="212" stroke="#2f354d" stroke-width="1"/>
+    <text x="26" y="232" class="mono" font-size="11" fill="#787c99">136 files  •  Active • Updated Dec 2026</text>
+    <text x="514" y="232" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#e0af68">Explore Repo →</text>
+  </g>
+  <rect x="1" y="1" width="538" height="246" rx="16" fill="none" stroke="url(#border)" stroke-width="1.4"/>
+</svg>

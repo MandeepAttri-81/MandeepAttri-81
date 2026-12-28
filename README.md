@@ -122,52 +122,56 @@ philosophy: "Consistency > Intensity. Learn deeply, build practically, share ope
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MandeepAttri-81/SentryEye-AI">👁️ SentryEye-AI</a></h3>
-      <p>AI-powered <b>face recognition &amp; security alert backend</b> built with Python and OpenCV. Encodes known faces, runs real-time recognition, plays audio alerts, and sends instant <b>Telegram Bot</b> notifications.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-        <img src="https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram API" />
-      </p>
-      <a href="https://github.com/MandeepAttri-81/SentryEye-AI"><b>View Repository →</b></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/MandeepAttri-81/SentryEye-AI">
+        <img src="./assets/projects/sentryeye-ai.svg" width="100%" alt="SentryEye-AI — AI Face Recognition &amp; Telegram Alert System" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MandeepAttri-81/Leetcode">⚡ LeetCode Java Vault</a></h3>
-      <p>Auto-synced collection of clean <b>Java DSA solutions</b> covering Linked Lists, Two Pointers, Sliding Window, Monotonic Stack, Queues, Prefix Sum, Greedy, DP, Bit Manipulation, Binary Search &amp; DFS/BFS.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/66+_Synced_Solutions-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="66+ Solutions" />
-        <img src="https://img.shields.io/github/stars/MandeepAttri-81/Leetcode?style=flat-square&color=e0af68" alt="Stars" />
-      </p>
-      <a href="https://github.com/MandeepAttri-81/Leetcode"><b>View Repository →</b></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/MandeepAttri-81/Leetcode">
+        <img src="./assets/projects/leetcode.svg" width="100%" alt="LeetCode Java Vault — 67+ Synced Java Solutions" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MandeepAttri-81/DSV-Science-Lab">📊 DSV-Science-Lab</a></h3>
-      <p>Hands-on <b>Data Science &amp; Visualization</b> lab notebooks featuring NumPy drills, Pandas DataFrames, data aggregation pipelines, and exploratory visualization practice sheets.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      </p>
-      <a href="https://github.com/MandeepAttri-81/DSV-Science-Lab"><b>View Repository →</b></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/MandeepAttri-81/DSV-Science-Lab">
+        <img src="./assets/projects/dsv-science-lab.svg" width="100%" alt="DSV-Science-Lab — Data Science &amp; Visualization Notebooks" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/MandeepAttri-81/BridgelabzTraining2Y">🧩 BridgelabzTraining2Y</a></h3>
-      <p>Structured <b>Java &amp; DSA training archive</b> featuring String manipulation, LinkedList assignments, Stacks/Queues/HashMaps, and Recursion &amp; Backtracking (<i>N-Queens, Word Search, Directory Size</i>).</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/DSA-bb9af7?style=flat-square&labelColor=1a1b26" alt="DSA" />
-        <img src="https://img.shields.io/badge/Backtracking-7dcfff?style=flat-square&labelColor=1a1b26" alt="Backtracking" />
-      </p>
-      <a href="https://github.com/MandeepAttri-81/BridgelabzTraining2Y"><b>View Repository →</b></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/MandeepAttri-81/BridgelabzTraining2Y">
+        <img src="./assets/projects/bridgelabz-2y.svg" width="100%" alt="BridgelabzTraining2Y — Java &amp; Backtracking DSA Archive" />
+      </a>
     </td>
   </tr>
 </table>
+
+<details>
+<summary><b>📋 View Live Repository Index &amp; Activity</b></summary>
+<br />
+
+| Repository | Focus | Language | Last Commit | Size | Stars |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **[SentryEye-AI](https://github.com/MandeepAttri-81/SentryEye-AI)** | Face Recognition &amp; Telegram Alerts | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/SentryEye-AI?style=flat-square&label=&color=7dcfff) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/SentryEye-AI?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/SentryEye-AI?style=flat-square&label=&color=e0af68) |
+| **[Leetcode](https://github.com/MandeepAttri-81/Leetcode)** | Daily Synced Java DSA Solutions | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/Leetcode?style=flat-square&label=&color=9ece6a) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/Leetcode?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/Leetcode?style=flat-square&label=&color=e0af68) |
+| **[DSV-Science-Lab](https://github.com/MandeepAttri-81/DSV-Science-Lab)** | NumPy, Pandas &amp; Visualization Labs | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/DSV-Science-Lab?style=flat-square&label=&color=ff9e64) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/DSV-Science-Lab?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/DSV-Science-Lab?style=flat-square&label=&color=e0af68) |
+| **[BridgelabzTraining2Y](https://github.com/MandeepAttri-81/BridgelabzTraining2Y)** | Core Java, LinkedLists &amp; Backtracking | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/BridgelabzTraining2Y?style=flat-square&label=&color=bb9af7) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/BridgelabzTraining2Y?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/BridgelabzTraining2Y?style=flat-square&label=&color=e0af68) |
+| **[Cloud-Coders](https://github.com/MandeepAttri-81/Cloud-Coders)** | Cloud &amp; Collaboration Hub | — | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/Cloud-Coders?style=flat-square&label=&color=565f89) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/Cloud-Coders?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/Cloud-Coders?style=flat-square&label=&color=e0af68) |
+| **[Bridgelabz-Training-1Y](https://github.com/MandeepAttri-81/Bridgelabz-Training-1Y)** | 1st Year Programming Archive | — | ![Last Commit](https://img.shields.io/github/last-commit/MandeepAttri-81/Bridgelabz-Training-1Y?style=flat-square&label=&color=565f89) | ![Size](https://img.shields.io/github/repo-size/MandeepAttri-81/Bridgelabz-Training-1Y?style=flat-square&label=&color=24283b) | ![Stars](https://img.shields.io/github/stars/MandeepAttri-81/Bridgelabz-Training-1Y?style=flat-square&label=&color=e0af68) |
+
+</details>
+
+<br />
+<a href="https://github.com/MandeepAttri-81?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Repositories-%E2%86%92-7aa2f7?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=1a1b26" alt="Explore All Repositories" />
+</a>
+
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
